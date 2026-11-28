@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Server/Example07-SuperpowerApp-OpenAI.csproj" />
+  <Project Path="Aspire/Example07-SuperpowerApp-OpenAI.Aspire.csproj" />
+</Solution>

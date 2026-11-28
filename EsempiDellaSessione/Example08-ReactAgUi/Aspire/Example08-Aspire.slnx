@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../Server/Example08-ReactAgUi.csproj" />
+  <Project Path="Example08-Aspire.csproj" />
+</Solution>

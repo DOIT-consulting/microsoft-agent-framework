@@ -1,0 +1,3 @@
+﻿namespace AgentFrameworkSamples.Workflows.Models;
+
+public record OrderedDestinationSuggestion(int Index, DestinationSuggestion DestinationSuggestion);

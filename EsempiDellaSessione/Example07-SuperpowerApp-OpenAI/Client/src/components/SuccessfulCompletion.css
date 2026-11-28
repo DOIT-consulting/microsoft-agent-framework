@@ -1,0 +1,17 @@
+.simple-card.success-card {
+  border: 1px solid #10b981;
+  border-left: 3px solid #10b981;
+  background-color: #006020;
+}
+
+.success-card h2 {
+    margin: 0;
+}
+
+.reservation-reference {
+  font-size: 1.5rem;
+}
+
+.reservation-reference span {
+  margin-right: 2rem;
+}

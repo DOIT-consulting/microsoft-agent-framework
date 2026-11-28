@@ -1,0 +1,6 @@
+
+.simple-card.failed-card {
+  border: 1px solid #800;
+  border-left: 3px solid #800;
+  background-color: #280000;
+}

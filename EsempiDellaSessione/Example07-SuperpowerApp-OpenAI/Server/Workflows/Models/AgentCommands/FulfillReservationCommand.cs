@@ -1,0 +1,3 @@
+﻿namespace Workflows.Models.AgentCommands;
+
+public record FulfillReservationCommand(FindFlightAndHotelResult Suggestion);
